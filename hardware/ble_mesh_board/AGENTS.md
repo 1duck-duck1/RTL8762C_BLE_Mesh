@@ -64,13 +64,13 @@ Trace dashboard instead.
 
 ## RTL8762C Mesh board notes
 
-- The wireless module is ITON RB8762-35A1, based on RTL8762CMF. Use `RB8762-35A1+Datasheet+V1.0_20241231(1).pdf` in the parent folder for pin mapping, footprint, and antenna placement.
+- The wireless module is ITON RB8762-35A1, based on RTL8762CMF. Use `../../docs/datasheets/RB8762-35A1_datasheet_v1.0_20241231.pdf` for pin mapping, footprint, and antenna placement.
 - Keep `VDD_BAT` and `VDDIO` within 1.8?3.3 V, with `VDDIO` no higher than `VDD_BAT`.
 - Preserve the module defaults needed at boot. In particular, P0_3 is a boot strap and requires a pull-up for normal operation. Keep P1_0/P1_1 available for SWD and P3_0/P3_1 available for the default HCI UART unless a documented pin-mux plan replaces them.
 - Follow the module vendor's recommended footprint and antenna clearance. Keep copper, routing, and nearby metal out of the antenna region as required by the datasheet.
 - Treat the external function boards as separate low-voltage modules. Do not drive relays, LED loads, or other high-current loads directly from module GPIO. Keep mains power design on a separate board with its own isolation and safety review.
 - The board's supply input and expansion connector pinout remain design decisions. Record the selected voltage/current budget in the schematic and project notes before finalizing the power circuit.
 - The current `.trace_sch` and `.trace_pcb` files are the Trace/MCP working design. The paired `.kicad_sch` and `.kicad_pcb` are the original KiCad skeletons. Do not edit both sets in parallel. Export the Trace design to KiCad when a KiCad handoff or review copy is needed.
-- Treat the Realtek Mesh SDK guide in `../mesh` as a 2019 reference. Confirm the exact SDK build, Mesh features, and provisioning compatibility for the supplied module before making interoperability claims.
+- Treat the Realtek Mesh SDK guide in `../../docs/mesh_docs` as a 2019 reference. Confirm the exact SDK build, Mesh features, and provisioning compatibility for the supplied module before making interoperability claims.
 - After schematic or board edits, run Trace ERC/DRC and review all findings against the module datasheet before fabrication outputs are considered ready.
 
