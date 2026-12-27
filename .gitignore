@@ -1,0 +1,26 @@
+# 构建产物（Keil MDK / GCC）
+*.o
+*.d
+*.crf
+*.axf
+*.dep
+*.map
+*.lst
+*.iex
+*.tra
+*.build_log.htm
+*.uvguix.*
+*.lck
+
+# 调试与日志
+JLinkLog.txt
+*.log
+
+# KiCad 本地历史备份（内含独立 git 仓库，不纳入版本管理）
+.history/
+
+# 编辑器与 IDE
+.vscode/
+.idea/
+*.swp
+*~
